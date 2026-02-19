@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Spoofytunes - Music Downloader</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>🎵 Spoofytunes</h1>
+                <p class="subtitle">Download your favorite music</p>
+            </header>
+            
+            <main>
+                <div class="search-section">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search for songs, artists, or albums...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+                </div>
+                
+                <div class="recommendation-section">
+                    <h2 class="recommendation-title">Recommendation</h2>
+                    <div class="recommendation-boxes">
+                        <div class="recommendation-box"></div>
+                        <div class="recommendation-box"></div>
+                        <div class="recommendation-box"></div>
+                        <div class="recommendation-box"></div>
+                    </div>
+                </div>
+                
+                <div class="results-section" id="resultsSection">
+                    <p class="placeholder-text">Search for music to get started</p>
+                </div>
+            </main>
+            
+            <footer>
+                <p>&copy; 2025 Spoofytunes. For educational purposes only.</p>
+            </footer>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
