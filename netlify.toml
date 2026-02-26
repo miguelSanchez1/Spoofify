@@ -1,0 +1,38 @@
+[build]
+  publish = "Spoofytunes-main/Spoofytunes-main"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/me"
+  to = "/.netlify/functions/me"
+  status = 200
+
+[[redirects]]
+  from = "/api/logout"
+  to = "/.netlify/functions/logout"
+  status = 200
+
+[[redirects]]
+  from = "/api/login"
+  to = "/.netlify/functions/login"
+  status = 200
+
+[[redirects]]
+  from = "/api/create-account"
+  to = "/.netlify/functions/create-account"
+  status = 200
+
+[[redirects]]
+  from = "/api/search"
+  to = "/.netlify/functions/search"
+  status = 200
+
+[[redirects]]
+  from = "/api/artist/:id/tracks"
+  to = "/.netlify/functions/artist-tracks?id=:id"
+  status = 200
+
+[[redirects]]
+  from = "/api/demo-audio"
+  to = "/.netlify/functions/demo-audio"
+  status = 200
