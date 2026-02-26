@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Create account - Spoofytunes</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>🎵 Spoofytunes</h1>
+                <p class="subtitle">Create your account</p>
+                <div class="header-auth">
+                    <a href="/" class="header-link">Back to home</a>
+                    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle theme">Dark mode</button>
+                </div>
+            </header>
+            <main>
+                <form id="createAccountForm" class="account-form">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" class="form-input" required autocomplete="username">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" class="form-input" required autocomplete="new-password" minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" class="form-input" required autocomplete="new-password">
+                    </div>
+                    <p id="formMessage" class="form-message" aria-live="polite"></p>
+                    <button type="submit" class="submit-btn">Create account</button>
+                </form>
+            </main>
+            <footer>
+                <p>&copy; 2025 Spoofytunes. For educational purposes only.</p>
+            </footer>
+        </div>
+        <script src="theme.js"></script>
+        <script src="create-account.js"></script>
+    </body>
+</html>
